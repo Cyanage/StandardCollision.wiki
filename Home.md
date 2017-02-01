@@ -6,6 +6,7 @@
 * Clickable Buttons
 * Scenes
 * Worlds
+* Tiling (One object being draw with multiple instances of a texture)
 
 
 
