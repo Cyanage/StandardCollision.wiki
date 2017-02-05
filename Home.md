@@ -1,9 +1,9 @@
 # Features
-* Objects
+* Objects ([How to Make Objects](https://github.com/Cyanage/StandardCollision/wiki/Making-Objects-&-Colliders))
  * Static Objects
  * Dynamic Objects
  * Static Colliders
-* Dynamic Colliders
+ * Dynamic Colliders
 * Clickable Buttons
 * Scenes
 * Worlds
