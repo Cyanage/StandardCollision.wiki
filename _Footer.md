@@ -1,1 +1,1 @@
-=D
+Det er cool
