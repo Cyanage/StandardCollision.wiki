@@ -1,7 +1,8 @@
 # Features
-* Static Objects
-* Dynamic Objects
-* Static Colliders
+* Objects
+ 1. Static Objects
+ 1. Dynamic Objects
+ 1. Static Colliders
 * Dynamic Colliders
 * Clickable Buttons
 * Scenes
