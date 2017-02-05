@@ -1,1 +1,1 @@
-* If a Dynamic collider hits a regular collider, the dynamic collider will move.
+* If a Dynamic collider hits a regular collider, the dynamic collider will move and the static one will not casue it is static.
