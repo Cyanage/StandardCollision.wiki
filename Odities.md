@@ -1,1 +1,2 @@
-* If a Dynamic collider hits a regular collider, the dynamic collider will move and the static one will not cause it is static.
+* If a Dynamic collider of type wall hits a static collider of type wall, the dynamic collider will move and the static one will not cause it is static.
+* If a Dynamic collider of type wall hits another dynamic collider of type wall neither will move.
