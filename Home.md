@@ -8,7 +8,7 @@
 * Scenes
 * Worlds
 * Tilesets (One object being draw with multiple instances of a texture)
-* Animations
+* [Animations](https://github.com/Cyanage/StandardCollision/wiki/Animations)
 
 
 
