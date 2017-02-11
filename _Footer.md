@@ -1,1 +1,1 @@
-Det er cool
+Det er cool, dette.
