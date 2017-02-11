@@ -7,8 +7,8 @@
 * Clickable Buttons
 * Scenes
 * Worlds
-* Tilesets (One object being draw with multiple instances of a texture) ()
-* Animations ()
+* Tilesets (One object being draw with multiple instances of a texture)
+* Animations
 
 
 
