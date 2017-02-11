@@ -1,1 +1,1 @@
-Remember to call TilesetDraw().
+* Remember to call TilesetDraw() in the draw method.
