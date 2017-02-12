@@ -2,4 +2,4 @@ When creating an object class implement either `IObject` or `ICollider`, dependi
 
 **If the object implements IDynamic set the isDynamic bool to true, if else false.**
 
-To draw an update the object class, and make it collide if it is a collider, you need to add the object class to a scene.  To add the object class to a scene, create a scene <Link to how to create a scene> and call the `add(ObjectType)()` method, i.e. `AddCollider()`
+To draw an update the object class, and make it collide if it is a collider, you need to add the object class to a scene.  To add the object class to a scene, create a scene <Link to how to create a scene> and call the `Add(ObjectType)()` method, i.e. `AddCollider()`
