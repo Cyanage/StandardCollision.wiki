@@ -1,0 +1,2 @@
+* Object : IObject
+* ColliderObject : ICollider
