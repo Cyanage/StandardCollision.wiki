@@ -1,5 +1,5 @@
-When creating an object class implement either `IObject` or `ICollider`, depending if you want it to be a collider or not.  If you want the object class to be able to move implement `IDynamic` as well.
+When creating an object make a class and inherit an `Object`, `ColliderObject`, or any other [object type](https://github.com/Cyanage/StandardCollision/wiki/List-of-object-types) depending on what you want it to be able to do.  If you want the object class to be able to move, implement the `IDynamic` interface.
 
 **If the object implements IDynamic set the isDynamic bool to true, if else false.**
 
-To draw an update the object class, and make it collide if it is a collider, you need to add the object class to a scene.  To add the object class to a scene, create a scene <Link to how to create a scene> and call the `Add(ObjectType)()` method, i.e. `AddCollider()`
+To draw an update the object class...
