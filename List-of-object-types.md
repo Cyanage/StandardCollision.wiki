@@ -1,6 +1,6 @@
 * `Object` : IObject
 * `ColliderObject` : ICollider
-* TileSetObject : IObject
-* TileSetCollider : ICollider
-* ButtonObject : IObject
-* ButtonCollider : ICollider
+* `TileSetObject` : `IObject`, More
+* `TileSetCollider` : `ICollider`, More
+* `ButtonObject`: `IObject`, More
+* `ButtonCollider` : `ICollider`, More
